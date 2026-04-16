@@ -1,0 +1,90 @@
+ul{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    margin-top: 10px;
+    text-decoration: none;
+    font-size: larger;
+
+}
+ul li a{
+    text-decoration: none;
+    color:rgb(215, 206, 206);
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(175, 146, 146);
+    margin: 0 10px;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: rgb(196, 165, 165);
+}
+nav a.active {
+    color: blue;
+    font-weight: bold;
+} 
+nav{
+    display: flex;
+    align-items: center; 
+    gap: 20px;
+    justify-content: center;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: Arial, sans-serif;
+
+}
+h1{
+    text-align: center;
+    color: rgb(213, 198, 198);
+    
+    }
+body {
+    background-image: url("C:\\Users\\joxyo\\OneDrive\\Desktop\\joxhtml\\WhatsApp Image 2026-04-15 at 2.21.19 PM.jpeg");
+    background-size: cover;
+}
+.container{
+    background-color: var(--box-color);
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px auto;
+    width: 60%;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 auto;  
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 300px;
+    margin: 0 auto;  
+}
+footer{
+    margin:310px 0px 0px 0px;
+    font-size:small;
+    box-shadow: 100px 100px 100px rgba(47, 46, 46, 0.1);}
+html, body {
+    height: 100%;
+    margin: 0;
+}
+body {
+
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: Arial, sans-serif;
+
+}

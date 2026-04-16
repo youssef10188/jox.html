@@ -1,0 +1,35 @@
+h1{
+  color:blue;
+}
+
+سلاله
+div p strong {
+    color:red;
+}
+
+ابن مباشر
+div>p{
+
+    color:red;
+
+}
+استخدم , لو عايز يتم اضافه تنسيق لحاجتين مع بعض
+p,h2{
+    color:red
+
+}
+لو عايز اضيف id بحط
+#test{
+    color:red;
+}
+class
+.test{
+
+    color:red; 
+}
+box model
+  border الحواف
+  h1{
+    border:solid 10px
+  }
+border-radius
